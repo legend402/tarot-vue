@@ -1,0 +1,145 @@
+/* 星星闪烁动画 */
+@keyframes twinkle {
+  0%, 100% { 
+    opacity: 0.3; 
+    transform: scale(1);
+    box-shadow: 0 0 2px var(--gold-light);
+  }
+  50% { 
+    opacity: 1; 
+    transform: scale(1.5);
+    box-shadow: 0 0 8px var(--gold-light), 0 0 15px var(--gold);
+  }
+}
+
+/* 神秘符号旋转 */
+@keyframes mysticRotate {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+/* 标题发光 */
+@keyframes glow {
+  0%, 100% { 
+    text-shadow: 0 0 20px var(--gold), 0 0 40px var(--gold), 0 0 60px var(--gold-dark);
+  }
+  50% { 
+    text-shadow: 0 0 30px var(--gold), 0 0 60px var(--gold), 0 0 90px var(--gold), 0 0 120px var(--gold-light);
+  }
+}
+
+/* 按钮光效 */
+@keyframes shine {
+  0% { left: -50%; }
+  100% { left: 150%; }
+}
+
+/* 卡牌悬停上浮 */
+@keyframes cardHover {
+  0% { transform: translateY(0); }
+  100% { transform: translateY(-10px); }
+}
+
+/* 卡牌揭示动画 */
+@keyframes cardReveal {
+  from {
+    opacity: 0;
+    transform: translateY(60px) scale(0.8) rotateX(-10deg);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1) rotateX(0);
+  }
+}
+
+/* 梦幻渐变背景 */
+@keyframes dreamyGradient {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+/* 星光流光 */
+@keyframes starStream {
+  0% {
+    transform: translateY(0) rotate(0deg);
+    opacity: 0;
+  }
+  10% {
+    opacity: 1;
+  }
+  90% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(-100vh) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+/* 脉冲发光 */
+@keyframes pulseGlow {
+  0%, 100% {
+    box-shadow: 0 0 20px rgba(212, 175, 55, 0.3);
+  }
+  50% {
+    box-shadow: 0 0 40px rgba(212, 175, 55, 0.6), 0 0 60px rgba(212, 175, 55, 0.3);
+  }
+}
+
+/* 雾气飘动 */
+@keyframes mistFloat {
+  0%, 100% {
+    transform: translateX(-5%) translateY(0);
+    opacity: 0.3;
+  }
+  50% {
+    transform: translateX(5%) translateY(-10px);
+    opacity: 0.5;
+  }
+}
+
+/* 呼吸效果 */
+@keyframes breathe {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 0.8;
+  }
+  50% {
+    transform: scale(1.05);
+    opacity: 1;
+  }
+}
+
+/* 文字淡入 */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* 闪光划过 */
+@keyframes flashSweep {
+  0% {
+    transform: translateX(-100%);
+    opacity: 0;
+  }
+  50% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+}
