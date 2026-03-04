@@ -99,7 +99,7 @@ function shuffle() {
     
     // 回归原位
     setTimeout(() => {
-      cards.value = cards.value.map((card, i) => {
+      cards.value = cards.value.map((_, i) => {
         const initial = initialPositions.value[i]!
         return {
           x: initial.x,
